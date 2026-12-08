@@ -4,17 +4,17 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#100b19">
-<meta name="description" content="Fan page non ufficiale di CHECKMATE — La Scacchiera di Sicilia. Personaggi, Stand, lore ed episodi.">
+<meta name="description" content="Fan page non ufficiale di CHECKMATE — La Scacchiera di Sicilia. Personaggi, Stand, lore ed episodi. Leggi l'Episodio 01 come fumetto.">
 <title>CHECKMATE — La Scacchiera di Sicilia | Fan Page</title>
 <style>
 :root{--bg:#0d0a13;--panel:#171221;--panel2:#21182f;--ink:#f7f0ff;--muted:#b9accb;--gold:#f6c85f;--violet:#b88aff;--orange:#ff784f;--line:#3a2b4d;--max:1180px}
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 70% 0%,#29143e 0,transparent 35%),var(--bg);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.65}
 a{color:inherit;text-decoration:none}button{font:inherit}.wrap{width:min(var(--max),calc(100% - 40px));margin:auto}
+#readProgress{position:fixed;top:0;left:0;height:4px;background:linear-gradient(90deg,var(--gold),var(--orange));width:0;z-index:50}
 header{position:sticky;top:0;z-index:20;background:#0d0a13eF;backdrop-filter:blur(16px);border-bottom:1px solid #ffffff18}
 .nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-weight:1000;letter-spacing:.12em;color:var(--gold);font-size:1.1rem}.brand span{color:var(--ink);font-weight:500;letter-spacing:.03em;font-size:.72rem;display:block;margin-top:-5px}
-nav{display:flex;gap:20px;align-items:center;font-size:.9rem;color:var(--muted)}nav a:hover{color:var(--gold)}.menu{display:none;background:none;border:1px solid var(--line);color:white;border-radius:10px;padding:8px 12px}
-.hero{padding:68px 0 76px;position:relative;overflow:hidden}.hero-grid{display:grid;grid-template-columns:1.02fr .98fr;gap:42px;align-items:center}.eyebrow{color:var(--gold);font-size:.78rem;font-weight:800;letter-spacing:.2em;text-transform:uppercase}.hero h1{font-size:clamp(3.2rem,8vw,6.6rem);line-height:.88;margin:18px 0 14px;letter-spacing:-.07em;text-shadow:4px 4px 0 #572b7b}.hero h1 em{display:block;color:var(--gold);font-style:normal;font-size:.42em;letter-spacing:.02em;margin-top:20px}.lead{font-size:1.12rem;color:#ddd1eb;max-width:590px}.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.btn{border:1px solid var(--gold);background:var(--gold);color:#1a1021;padding:12px 19px;border-radius:999px;font-weight:850;cursor:pointer;display:inline-flex;align-items:center;gap:8px}.btn.secondary{background:transparent;color:var(--ink);border-color:#765b91}.btn:hover{transform:translateY(-2px);filter:brightness(1.08)}.hero-art{min-height:430px;border-radius:24px;overflow:hidden;border:1px solid #ffffff22;background:url('checkmate-poster.png') center/cover;box-shadow:0 25px 80px #0008;position:relative}.hero-art img{width:100%;height:100%;object-fit:cover;display:block;min-height:430px}.poster-fallback{height:430px;display:flex;flex-direction:column;align-items:center;justify-content:center;font-size:4rem;font-weight:1000;color:var(--gold);text-shadow:3px 4px #1b102d}.poster-fallback small{font-size:.85rem;letter-spacing:.25em;color:white}
-.hero-art:after{content:"";position:absolute;inset:0;box-shadow:inset 0 0 90px #10081788;pointer-events:none}
+nav{display:flex;gap:20px;align-items:center;font-size:.9rem;color:var(--muted)}nav a:hover{color:var(--gold)}nav a.cta{color:var(--gold);border:1px solid var(--gold);border-radius:999px;padding:7px 14px;font-weight:800}.menu{display:none;background:none;border:1px solid var(--line);color:white;border-radius:10px;padding:8px 12px}
+.hero{padding:68px 0 76px;position:relative;overflow:hidden}.hero-grid{display:grid;grid-template-columns:1.02fr .98fr;gap:42px;align-items:center}.eyebrow{color:var(--gold);font-size:.78rem;font-weight:800;letter-spacing:.2em;text-transform:uppercase}.hero h1{font-size:clamp(3.2rem,8vw,6.6rem);line-height:.88;margin:18px 0 14px;letter-spacing:-.07em;text-shadow:4px 4px 0 #572b7b}.hero h1 em{display:block;color:var(--gold);font-style:normal;font-size:.42em;letter-spacing:.02em;margin-top:20px}.lead{font-size:1.12rem;color:#ddd1eb;max-width:590px}.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.btn{border:1px solid var(--gold);background:var(--gold);color:#1a1021;padding:12px 19px;border-radius:999px;font-weight:850;cursor:pointer;display:inline-flex;align-items:center;gap:8px}.btn.secondary{background:transparent;color:var(--ink);border-color:#765b91}.btn:hover{transform:translateY(-2px);filter:brightness(1.08)}.hero-art{min-height:430px;border-radius:24px;overflow:hidden;border:1px solid #ffffff22;background:#21182f;box-shadow:0 25px 80px #0008;position:relative}.hero-art img{width:100%;height:100%;object-fit:cover;display:block;min-height:430px}.hero-art:after{content:"";position:absolute;inset:0;box-shadow:inset 0 0 90px #10081788;pointer-events:none}.hero-caption{position:absolute;left:16px;bottom:14px;z-index:2;background:#0d0a13cc;border:1px solid #ffffff22;border-radius:999px;padding:6px 12px;font-size:.78rem;color:#f6e6bd}
 .stats{display:flex;gap:24px;flex-wrap:wrap;margin-top:28px;color:var(--muted);font-size:.85rem}.stats b{display:block;color:var(--ink);font-size:1.25rem}
 section{padding:76px 0;scroll-margin-top:76px}.section-head{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:28px}.kicker{color:var(--orange);font-weight:850;letter-spacing:.16em;text-transform:uppercase;font-size:.72rem}.section-head h2{font-size:clamp(2rem,4vw,3.2rem);line-height:1.05;margin:8px 0 0;letter-spacing:-.04em}.section-head p{color:var(--muted);max-width:520px;margin:0}
 .notice{border:1px solid #8b6b35;background:linear-gradient(100deg,#342513,#21182f);padding:16px 18px;border-radius:14px;color:#f6e6bd;margin:22px 0}.notice b{color:var(--gold)}
@@ -28,9 +28,6 @@ footer{border-top:1px solid var(--line);padding:32px 0;color:var(--muted);font-s
 .search{width:100%;max-width:360px;background:#171221;border:1px solid var(--line);padding:11px 14px;border-radius:10px;color:white}
 .reader-tools{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:16px 0}
 #topBtn{position:fixed;right:18px;bottom:18px;border:1px solid var(--line);background:#251a35;color:white;border-radius:50%;width:46px;height:46px;cursor:pointer;display:none}
-@media(max-width:850px){.hero-grid,.lore-grid{grid-template-columns:1fr}.hero-art{min-height:300px}.hero-art img{min-height:300px}.grid,.cast-grid{grid-template-columns:repeat(2,1fr)}nav{display:none;position:absolute;top:72px;left:0;right:0;background:#100b19;padding:18px 24px;flex-direction:column;align-items:flex-start;border-bottom:1px solid var(--line)}nav.open{display:flex}.menu{display:block}.section-head{display:block}.section-head p{margin-top:12px}}
-@media(max-width:560px){.wrap{width:min(100% - 28px,var(--max))}.hero{padding:48px 0}.hero-grid{gap:24px}.hero-art,.hero-art img{min-height:240px}.grid,.cast-grid{grid-template-columns:1fr}.piece-list{grid-template-columns:1fr}.stats{gap:15px}.episode summary{padding:15px 12px;gap:10px}.ep-state{display:none}section{padding:54px 0}}
-
 .gallery-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
 .gallery-card{padding:0;overflow:hidden;cursor:pointer;text-align:left;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:17px;transition:transform .2s,border-color .2s}
 .gallery-card:hover{transform:translateY(-4px);border-color:var(--gold)}
@@ -44,16 +41,49 @@ footer{border-top:1px solid var(--line);padding:32px 0;color:var(--muted);font-s
 .lightbox img{max-width:100%;max-height:78vh;object-fit:contain;border-radius:12px;box-shadow:0 20px 90px #000}
 .lightbox p{color:#eee;margin:0;text-align:center}
 .lightbox-close{position:absolute;top:16px;right:20px;border:1px solid #ffffff55;background:#21182f;color:white;border-radius:999px;padding:9px 15px;cursor:pointer}
-@media(max-width:850px){.gallery-grid{grid-template-columns:repeat(2,1fr)}}
-@media(max-width:560px){.gallery-grid{grid-template-columns:1fr}.lightbox{padding:12px}}
-
+/* --- lettore a fumetti --- */
+.comic-shell{background:linear-gradient(160deg,#1c1229,#120b1c);border:1px solid var(--line);border-radius:24px;padding:26px;margin-top:8px}
+.comic-intro{color:#e3d8ef;max-width:820px}.comic-intro p{margin:8px 0}
+.mode-switch{display:flex;gap:10px;flex-wrap:wrap;margin:20px 0 6px}
+.mode-switch .btn{padding:10px 16px}
+.mode-switch .btn.active{background:var(--orange);border-color:var(--orange);color:#1a1021}
+.seq-index{display:flex;gap:8px;flex-wrap:wrap;margin:16px 0}
+.seq-chip{border:1px solid var(--line);background:#171221;color:var(--ink);border-radius:999px;padding:8px 13px;cursor:pointer;font-size:.85rem;font-weight:700}
+.seq-chip.active{background:var(--gold);border-color:var(--gold);color:#1a1021}
+.seq-chip.done{border-color:var(--gold);color:var(--gold)}
+.panel{border:2px solid #f6c85f55;border-radius:20px;overflow:hidden;background:#0d0a13;margin:18px 0}
+.panel img{display:block;width:100%;height:auto;background:#21182f}
+.panel-head{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding:16px 20px 0}
+.panel-head .seq{font-size:.72rem;letter-spacing:.16em;color:var(--orange);font-weight:900;text-transform:uppercase}
+.panel-head h3{margin:4px 0 0;font-size:1.5rem;letter-spacing:-.02em}
+.panel-head .time{color:var(--muted);font-size:.85rem;border:1px solid var(--line);border-radius:999px;padding:4px 10px}
+.panel-body{padding:16px 20px 22px}
+.narr{color:#e3d8ef;margin:10px 0}
+.bubble{max-width:88%;margin:12px 0;padding:12px 16px;border-radius:18px;line-height:1.55;background:#ffffff08;border:1px solid #ffffff14}
+.bubble b{display:block;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;margin-bottom:4px;color:var(--gold)}
+.bubble.left{margin-right:auto;border-bottom-left-radius:4px}
+.bubble.right{margin-left:auto;border-bottom-right-radius:4px;text-align:left}
+.bubble.center{margin-left:auto;margin-right:auto;text-align:center;border-color:#b88aff66}
+.bubble.who-peppe b{color:var(--orange)}
+.bubble.who-giocatore b,.bubble.who-voce b,.bubble.who-sconosciuto b{color:var(--violet)}
+.bubble.who-checkmate b,.bubble.who-foxfire b{color:var(--gold)}
+.panel-nav{display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin-top:6px}
+.panel-nav .progress{color:var(--muted);font-size:.9rem}
+.panel-nav .btn:disabled{opacity:.35;cursor:default;transform:none;filter:none}
+.comic-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:22px}
+.comic-grid .panel{margin:0}
+.comic-grid .panel img{aspect-ratio:16/10;object-fit:cover}
+.comic-end{margin-top:22px;text-align:center}
+@media(max-width:850px){.hero-grid,.lore-grid{grid-template-columns:1fr}.hero-art{min-height:300px}.hero-art img{min-height:300px}.grid,.cast-grid{grid-template-columns:repeat(2,1fr)}.gallery-grid{grid-template-columns:repeat(2,1fr)}nav{display:none;position:absolute;top:72px;left:0;right:0;background:#100b19;padding:18px 24px;flex-direction:column;align-items:flex-start;border-bottom:1px solid var(--line)}nav.open{display:flex}.menu{display:block}.section-head{display:block}.section-head p{margin-top:12px}.comic-grid{grid-template-columns:1fr}}
+@media(max-width:560px){.wrap{width:min(100% - 28px,var(--max))}.hero{padding:48px 0}.hero-grid{gap:24px}.hero-art,.hero-art img{min-height:240px}.grid,.cast-grid{grid-template-columns:1fr}.piece-list{grid-template-columns:1fr}.stats{gap:15px}.episode summary{padding:15px 12px;gap:10px}.ep-state{display:none}section{padding:54px 0}.gallery-grid{grid-template-columns:1fr}.lightbox{padding:12px}.comic-shell{padding:16px}.bubble{max-width:100%}}
 </style>
 </head>
 <body>
+<div id="readProgress"></div>
 <header><div class="wrap nav">
   <a class="brand" href="#home">CHECKMATE <span>LA SCACCHIERA DI SICILIA</span></a>
   <button class="menu" id="menuBtn" aria-label="Apri menu">☰</button>
-  <nav id="nav"><a href="#storia">La storia</a><a href="#personaggi">Personaggi</a><a href="#stand">Stand</a><a href="#episodi">Episodi</a><a href="#galleria">Galleria</a><a href="#lore">Universo</a></nav>
+  <nav id="nav"><a href="#storia">La storia</a><a href="#personaggi">Personaggi</a><a href="#stand">Stand</a><a href="#fumetto">Fumetto</a><a href="#episodi">Episodi</a><a href="#galleria">Galleria</a><a href="#lore">Universo</a></nav>
 </div></header>
 
 <main>
@@ -62,15 +92,15 @@ footer{border-top:1px solid var(--line);padding:32px 0;color:var(--muted);font-s
   <div class="eyebrow">Fan page non ufficiale · Anime originale</div>
   <h1>CHECK<span style="color:var(--orange)">MATE</span><em>LA PARTITA È APPENA INIZIATA.</em></h1>
   <p class="lead">Due ragazzi di Grotte. Due Stand fuori dal comune. Un'antica scacchiera capace di cambiare il destino. Benvenuti nella saga soprannaturale dove la strategia incontra il caos.</p>
-  <div class="hero-actions"><a class="btn" href="#episodi">▶ Leggi l'episodio 1</a><a class="btn secondary" href="#personaggi">Scopri i personaggi</a></div>
-  <div class="stats"><div><b>12</b> Episodi previsti</div><div><b>2</b> Protagonisti</div><div><b>7</b> Pezzi leggendari</div><div><b>∞</b> Mosse imprevedibili</div></div>
+  <div class="hero-actions"><a class="btn" href="#fumetto">▶ Leggi il fumetto</a><a class="btn secondary" href="#episodi">Leggi l'episodio 1</a><a class="btn secondary" href="#personaggi">Scopri i personaggi</a></div>
+  <div class="stats"><div><b>12</b> Episodi previsti</div><div><b>2</b> Protagonisti</div><div><b>7</b> Pezzi leggendari</div><div><b>∞</b> Mosse imprevedibili</div><div><b>8</b> Vignette illustrate</div></div>
  </div>
- <div class="hero-art"><img src="checkmate-poster.png" alt="Poster illustrato della saga CHECKMATE"></div>
+ <div class="hero-art"><img id="heroImg" src="" alt="Manuel e Peppe giocano a scacchi in una piazza di Grotte di notte, mentre una pedina si illumina di viola"><span class="hero-caption">Episodio 01 · Una sera qualunque a Grotte</span></div>
 </div></section>
 
 <section id="storia"><div class="wrap">
  <div class="section-head"><div><div class="kicker">Il punto di partenza</div><h2>Una partita fuori controllo.</h2></div><p>Una serata ordinaria a Grotte diventa l'inizio di qualcosa di molto più grande.</p></div>
- <div class="notice"><b>Nota sullo stato della saga:</b> l'Episodio 01 è il primo episodio sviluppato in forma narrativa completa. Gli episodi 02–12 sono attualmente presentati come trama e anticipazioni: non sono ancora capitoli completi.</div>
+ <div class="notice"><b>Nota sullo stato della saga:</b> l'Episodio 01 è il primo episodio sviluppato in forma narrativa completa — ora anche come fumetto, con 8 vignette illustrate. Gli episodi 02–12 sono attualmente presentati come trama e anticipazioni: non sono ancora capitoli completi.</div>
  <div class="card"><p>In Sicilia, alcune persone iniziano a manifestare poteri soprannaturali chiamati <b>Stand</b>. Manuel e Peppe vengono trascinati in una partita che coinvolge un antico artefatto: la <b>Scacchiera di Akragas</b>, composta da sette pezzi misteriosi. Un'organizzazione segreta vuole riunirli per imporre un ordine assoluto al mondo.</p><p>Manuel affronta il mistero con strategia e calcolo. Peppe lo affronta con creatività e improvvisazione. Insieme dovranno capire se il destino è una partita già scritta… o se esiste sempre una mossa inaspettata.</p></div>
 </div></section>
 
@@ -93,11 +123,32 @@ footer{border-top:1px solid var(--line);padding:32px 0;color:var(--muted);font-s
  <div class="quote-box" style="margin-top:20px"><div class="quote">«Ogni situazione è una partita… e io penso sempre tre mosse avanti.»</div><p style="color:var(--muted);margin-bottom:0">— Manuel</p></div>
 </div></section>
 
+<section id="fumetto"><div class="wrap">
+ <div class="section-head"><div><div class="kicker">Episodio 01 · Il giocatore di Grotte</div><h2>La storia, come un fumetto.</h2></div><p>Otto vignette illustrate, una per sequenza. Scorri le vignette una alla volta, oppure guardale tutte insieme. I dialoghi sono quelli dell'episodio.</p></div>
+ <div class="comic-shell">
+  <div class="comic-intro" id="comicIntro"></div>
+  <div class="mode-switch">
+    <button class="btn active" id="modeSingle" type="button">📖 Una vignetta alla volta</button>
+    <button class="btn secondary" id="modeGrid" type="button">▦ Tutte le vignette</button>
+    <a class="btn secondary" href="#episodi">📝 Leggi come testo</a>
+  </div>
+  <div class="seq-index" id="seqIndex" role="tablist" aria-label="Sequenze dell'episodio 01"></div>
+  <div id="comicSingle"></div>
+  <div class="panel-nav" id="comicNav">
+    <button class="btn secondary" id="prevPanel" type="button">← Vignetta precedente</button>
+    <span class="progress" id="comicProgress"></span>
+    <button class="btn" id="nextPanel" type="button">Vignetta successiva →</button>
+  </div>
+  <div class="comic-grid" id="comicGrid" hidden></div>
+  <div class="comic-end"><div class="quote-box"><div class="quote">FINE EPISODIO 01 — TO BE CONTINUED…</div><p style="color:var(--muted)">Prossimo episodio: <b style="color:var(--gold)">02 — L'Ombra di Akragas</b></p><p style="margin-bottom:0"><a class="btn" href="#episodi">Vai alla scaletta degli episodi</a></p></div></div>
+ </div>
+</div></section>
+
 <section id="episodi"><div class="wrap">
- <div class="section-head"><div><div class="kicker">Guida agli episodi</div><h2>La serie, episodio dopo episodio.</h2></div><p>Apri il primo episodio per leggere la storia. Gli altri titoli mostrano la scaletta narrativa prevista per la stagione.</p></div>
- <div class="reader-tools"><input class="search" id="episodeSearch" placeholder="Cerca un episodio o una parola…" aria-label="Cerca episodi"><button class="btn secondary" id="expandAll">Apri tutto</button><button class="btn secondary" id="collapseAll">Chiudi tutto</button></div>
+ <div class="section-head"><div><div class="kicker">Guida agli episodi</div><h2>La serie, episodio dopo episodio.</h2></div><p>Apri il primo episodio per leggere la storia per intero, anche come testo. Gli altri titoli mostrano la scaletta narrativa prevista per la stagione.</p></div>
+ <div class="reader-tools"><input class="search" id="episodeSearch" placeholder="Cerca un episodio o una parola…" aria-label="Cerca episodi"><button class="btn secondary" id="expandAll">Apri tutto</button><button class="btn secondary" id="collapseAll">Chiudi tutto</button><a class="btn secondary" href="#fumetto">Leggi come fumetto ↑</a></div>
  <div class="episode-list" id="episodeList">
-  <details class="episode" open data-search="01 giocatore grotte manuel peppe stand risveglio"><summary><span class="ep-num">01</span><span class="ep-title">Il giocatore di Grotte</span><span class="ep-state">EPISODIO COMPLETO</span><span>⌄</span></summary><div class="ep-body">
+<details class="episode" open data-search="01 giocatore grotte manuel peppe stand risveglio"><summary><span class="ep-num">01</span><span class="ep-title">Il giocatore di Grotte</span><span class="ep-state">EPISODIO COMPLETO</span><span>⌄</span></summary><div class="ep-body">
    <p><b>Durata prevista:</b> 24 minuti · <b>Ambientazione:</b> Grotte, Agrigento · <b>Tema:</b> non puoi vincere una partita se non sai chi ha mosso per primo.</p>
    <p>Una normale serata tra amici si trasforma in un incubo quando Manuel nota qualcosa di impossibile durante una partita a scacchi. Una pedina si muove da sola. Poco dopo, Peppe scopre di poter materializzare qualcosa che fino a quel momento esisteva soltanto nella sua immaginazione.</p>
    <div class="scene">Sequenza 1 · Una sera qualunque · 00:00–03:00</div>
@@ -149,6 +200,7 @@ footer{border-top:1px solid var(--line);padding:32px 0;color:var(--muted);font-s
    <p>La fotografia si gira. Sul retro è scritto: <b>AKRAGAS — ARCHIVIO RISERVATO.</b></p>
    <div class="quote-box" style="margin-top:22px"><div class="quote">FINE EPISODIO 01 — TO BE CONTINUED…</div><p>Prossimo episodio: <b>02 — L'Ombra di Akragas</b></p></div>
   </div></details>
+
   <details class="episode" data-search="02 ombra akragas valle templi reliquia"><summary><span class="ep-num">02</span><span class="ep-title">L'ombra di Akragas</span><span class="ep-state">TRAMA IN SVILUPPO</span><span>⌄</span></summary><div class="ep-body"><p>Manuel e Peppe raggiungono la Valle dei Templi dopo aver trovato un riferimento all'Archivio Riservato. Sotto le rovine scoprono la prima traccia della Scacchiera di Akragas: un artefatto diviso in sette pezzi, la cui origine sembra precedere la storia conosciuta degli Stand.</p><p><b>Gancio finale:</b> una pedina incisa con un simbolo sconosciuto reagisce alla presenza di CHECKMATE.</p></div></details>
   <details class="episode" data-search="03 nuove pedine alleati stand"><summary><span class="ep-num">03</span><span class="ep-title">Le nuove pedine</span><span class="ep-state">TRAMA IN SVILUPPO</span><span>⌄</span></summary><div class="ep-body"><p>I protagonisti incontrano altri utilizzatori di Stand. Un possibile alleato offre informazioni sull'artefatto, ma una contraddizione nei suoi racconti fa nascere il sospetto che qualcuno stia mentendo.</p></div></details>
   <details class="episode" data-search="04 cavallo caltanissetta traiettorie"><summary><span class="ep-num">04</span><span class="ep-title">Il Cavallo di Caltanissetta</span><span class="ep-state">TRAMA IN SVILUPPO</span><span>⌄</span></summary><div class="ep-body"><p>Un avversario con uno Stand che si muove secondo traiettorie a L mette Manuel in difficoltà. Per la prima volta la strategia di CHECKMATE sembra non bastare.</p></div></details>
@@ -163,27 +215,26 @@ footer{border-top:1px solid var(--line);padding:32px 0;color:var(--muted);font-s
  </div>
 </div></section>
 
-
 <section id="galleria"><div class="wrap">
- <div class="section-head"><div><div class="kicker">Archivio visivo</div><h2>La galleria ufficiale della saga.</h2></div><p>Tutte le illustrazioni originali generate durante la creazione di CHECKMATE, raccolte in un unico posto. Tocca un'immagine per ingrandirla.</p></div>
+ <div class="section-head"><div><div class="kicker">Archivio visivo</div><h2>La galleria ufficiale della saga.</h2></div><p>Tutte le illustrazioni originali create per CHECKMATE, raccolte in un unico posto. Tocca un'immagine per ingrandirla.</p></div>
  <div class="gallery-grid">
-  <button class="gallery-card" type="button" data-full="images/a_vibrant_exaggerated_anime_cartoon_scene_of_the.png" data-title="Manuel in versione anime" aria-label="Apri immagine: Manuel in versione anime">
-          <img src="images/a_vibrant_exaggerated_anime_cartoon_scene_of_the.png" alt="Manuel in versione anime" loading="lazy">
+  <button class="gallery-card" type="button" data-full="a_vibrant_exaggerated_anime_cartoon_scene_of_the.png" data-title="Manuel in versione anime" aria-label="Apri immagine: Manuel in versione anime">
+          <img src="a_vibrant_exaggerated_anime_cartoon_scene_of_the.png" alt="Manuel in versione anime" loading="lazy">
           <span class="gallery-caption"><b>Manuel in versione anime</b><small>Ritratto anime iniziale, con ambientazione colorata e dettagli cartoon.</small></span>
-        </button><button class="gallery-card" type="button" data-full="images/a_detailed_dynamic_jojo_s_bizarre_adventure_style.png" data-title="Manuel — Stand User" aria-label="Apri immagine: Manuel — Stand User">
-          <img src="images/a_detailed_dynamic_jojo_s_bizarre_adventure_style.png" alt="Manuel — Stand User" loading="lazy">
+        </button><button class="gallery-card" type="button" data-full="a_detailed_dynamic_jojo_s_bizarre_adventure_style.png" data-title="Manuel — Stand User" aria-label="Apri immagine: Manuel — Stand User">
+          <img src="a_detailed_dynamic_jojo_s_bizarre_adventure_style.png" alt="Manuel — Stand User" loading="lazy">
           <span class="gallery-caption"><b>Manuel — Stand User</b><small>Prima illustrazione JoJo: Manuel con il suo Stand viola.</small></span>
-        </button><button class="gallery-card" type="button" data-full="images/a_dynamic_comic_manga_style_jojo_like_anime_poste.png" data-title="CHECKMATE — Stand profile" aria-label="Apri immagine: CHECKMATE — Stand profile">
-          <img src="images/a_dynamic_comic_manga_style_jojo_like_anime_poste.png" alt="CHECKMATE — Stand profile" loading="lazy">
+        </button><button class="gallery-card" type="button" data-full="a_dynamic_comic_manga_style_jojo_like_anime_poste.png" data-title="CHECKMATE — Stand profile" aria-label="Apri immagine: CHECKMATE — Stand profile">
+          <img src="a_dynamic_comic_manga_style_jojo_like_anime_poste.png" alt="CHECKMATE — Stand profile" loading="lazy">
           <span class="gallery-caption"><b>CHECKMATE — Stand profile</b><small>Scheda illustrata dello Stand CHECKMATE e delle sue abilità.</small></span>
-        </button><button class="gallery-card" type="button" data-full="images/a_detailed_anime_style_illustrated_poster_series_p.png" data-title="La Scacchiera di Sicilia" aria-label="Apri immagine: La Scacchiera di Sicilia">
-          <img src="images/a_detailed_anime_style_illustrated_poster_series_p.png" alt="La Scacchiera di Sicilia" loading="lazy">
+        </button><button class="gallery-card" type="button" data-full="a_detailed_anime_style_illustrated_poster_series_p.png" data-title="La Scacchiera di Sicilia" aria-label="Apri immagine: La Scacchiera di Sicilia">
+          <img src="a_detailed_anime_style_illustrated_poster_series_p.png" alt="La Scacchiera di Sicilia" loading="lazy">
           <span class="gallery-caption"><b>La Scacchiera di Sicilia</b><small>Primo poster della saga, con protagonisti, antagonista e scaletta della stagione.</small></span>
-        </button><button class="gallery-card" type="button" data-full="images/a_complex_vibrant_anime_manga_poster_layout_in_joj.png" data-title="Manuel &amp; Peppe — I due protagonisti" aria-label="Apri immagine: Manuel &amp; Peppe — I due protagonisti">
-          <img src="images/a_complex_vibrant_anime_manga_poster_layout_in_joj.png" alt="Manuel &amp; Peppe — I due protagonisti" loading="lazy">
+        </button><button class="gallery-card" type="button" data-full="a_complex_vibrant_anime_manga_poster_layout_in_joj.png" data-title="Manuel &amp; Peppe — I due protagonisti" aria-label="Apri immagine: Manuel &amp; Peppe — I due protagonisti">
+          <img src="a_complex_vibrant_anime_manga_poster_layout_in_joj.png" alt="Manuel &amp; Peppe — I due protagonisti" loading="lazy">
           <span class="gallery-caption"><b>Manuel &amp; Peppe — I due protagonisti</b><small>Poster della saga con CHECKMATE e FOXFIRE.</small></span>
-        </button><button class="gallery-card" type="button" data-full="images/a_cinematic_anime_storyboard_collage_comic_panel_l.png" data-title="Episodio 01 — Il giocatore di Grotte" aria-label="Apri immagine: Episodio 01 — Il giocatore di Grotte">
-          <img src="images/a_cinematic_anime_storyboard_collage_comic_panel_l.png" alt="Episodio 01 — Il giocatore di Grotte" loading="lazy">
+        </button><button class="gallery-card" type="button" data-full="a_cinematic_anime_storyboard_collage_comic_panel_l.png" data-title="Episodio 01 — Il giocatore di Grotte" aria-label="Apri immagine: Episodio 01 — Il giocatore di Grotte">
+          <img src="a_cinematic_anime_storyboard_collage_comic_panel_l.png" alt="Episodio 01 — Il giocatore di Grotte" loading="lazy">
           <span class="gallery-caption"><b>Episodio 01 — Il giocatore di Grotte</b><small>Storyboard illustrato del primo episodio.</small></span>
         </button>
  </div>
@@ -211,41 +262,111 @@ footer{border-top:1px solid var(--line);padding:32px 0;color:var(--muted);font-s
 
 <footer><div class="wrap footer-row"><div><b style="color:var(--gold)">CHECKMATE — LA SCACCHIERA DI SICILIA</b><br>Fan page narrativa non ufficiale, progetto creativo originale.</div><div>Realizzato per i fan · <a href="#home" style="color:var(--gold)">Torna all'inizio ↑</a><br><small>Non affiliato a Shueisha, David Production o ai detentori dei marchi JoJo's Bizarre Adventure.</small></div></div></footer>
 <button id="topBtn" aria-label="Torna in alto">↑</button>
+<script src="assets/js/images.js"></script>
+<script src="assets/js/comic.js"></script>
 <script>
-const menuBtn=document.getElementById('menuBtn'),nav=document.getElementById('nav');
-menuBtn.addEventListener('click',()=>nav.classList.toggle('open'));
-nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>nav.classList.remove('open')));
-document.getElementById('expandAll').addEventListener('click',()=>document.querySelectorAll('.episode').forEach(e=>e.open=true));
-document.getElementById('collapseAll').addEventListener('click',()=>document.querySelectorAll('.episode').forEach(e=>e.open=false));
-document.getElementById('episodeSearch').addEventListener('input',e=>{
- const q=e.target.value.toLowerCase().trim();
- document.querySelectorAll('.episode').forEach(ep=>{ep.style.display=(!q||ep.innerText.toLowerCase().includes(q)||ep.dataset.search.includes(q))?'':'none';});
+var menuBtn=document.getElementById('menuBtn'),nav=document.getElementById('nav');
+menuBtn.addEventListener('click',function(){nav.classList.toggle('open')});
+nav.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){nav.classList.remove('open')})});
+document.getElementById('expandAll').addEventListener('click',function(){document.querySelectorAll('.episode').forEach(function(e){e.open=true})});
+document.getElementById('collapseAll').addEventListener('click',function(){document.querySelectorAll('.episode').forEach(function(e){e.open=false})});
+document.getElementById('episodeSearch').addEventListener('input',function(e){
+ var q=e.target.value.toLowerCase().trim();
+ document.querySelectorAll('.episode').forEach(function(ep){ep.style.display=(!q||ep.innerText.toLowerCase().includes(q)||ep.dataset.search.includes(q))?'':'none';});
 });
-
-document.querySelectorAll('.gallery-card').forEach(card=>{
- card.addEventListener('click',()=>{
-  const box=document.getElementById('lightbox');
-  const img=document.getElementById('lightboxImage');
+document.querySelectorAll('.gallery-card').forEach(function(card){
+ card.addEventListener('click',function(){
+  var box=document.getElementById('lightbox');
+  var img=document.getElementById('lightboxImage');
   img.src=card.dataset.full; img.alt=card.dataset.title;
   document.getElementById('lightboxTitle').textContent=card.dataset.title;
   box.classList.add('open'); box.focus(); document.body.style.overflow='hidden';
  });
 });
 function closeLightbox(){
- const box=document.getElementById('lightbox');
+ var box=document.getElementById('lightbox');
  box.classList.remove('open'); document.body.style.overflow='';
  document.getElementById('lightboxImage').src='';
 }
 document.getElementById('lightboxClose').addEventListener('click',closeLightbox);
-document.getElementById('lightbox').addEventListener('click',e=>{
+document.getElementById('lightbox').addEventListener('click',function(e){
  if(e.target.id==='lightbox') closeLightbox();
 });
-document.addEventListener('keydown',e=>{
+document.addEventListener('keydown',function(e){
  if(e.key==='Escape') closeLightbox();
+ if(e.key==='ArrowRight' && !document.getElementById('lightbox').classList.contains('open')) showPanel(current+1);
+ if(e.key==='ArrowLeft' && !document.getElementById('lightbox').classList.contains('open')) showPanel(current-1);
 });
-
-const topBtn=document.getElementById('topBtn');
-window.addEventListener('scroll',()=>topBtn.style.display=window.scrollY>500?'block':'none');
-topBtn.addEventListener('click',()=>window.scrollTo({top:0,behavior:'smooth'}));
+var topBtn=document.getElementById('topBtn');
+window.addEventListener('scroll',function(){
+ topBtn.style.display=window.scrollY>500?'block':'none';
+ var h=document.documentElement, max=h.scrollHeight-h.clientHeight;
+ document.getElementById('readProgress').style.width=(max>0?(h.scrollTop/max)*100:0)+'%';
+});
+topBtn.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'})});
+/* copertina */
+if(window.COMIC_IMG && COMIC_IMG.cover){ document.getElementById('heroImg').src=COMIC_IMG.cover; }
+/* lettore a fumetti */
+var current=0;
+try{ var saved=parseInt(localStorage.getItem('checkmatePanel')||'0',10); if(saved>=0 && saved<COMIC_PANELS.length) current=saved; }catch(e){}
+function esc(s){return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;')}
+function whoClass(w){
+ var k=w.toLowerCase().replace(/[^a-z]/g,'');
+ if(k==='peppe') return 'who-peppe';
+ if(k==='ilgiocatore'||k==='vocemisteriosa'||k==='sconosciuto') return 'who-giocatore';
+ if(k==='checkmate'||k==='foxfire') return 'who-checkmate';
+ return '';
+}
+function whoSide(w){
+ var k=w.toLowerCase().replace(/[^a-z]/g,'');
+ if(k==='peppe'||k==='foxfire') return 'right';
+ if(k==='ilgiocatore'||k==='vocemisteriosa'||k==='sconosciuto'||k==='checkmate') return 'center';
+ return 'left';
+}
+function panelHTML(p){
+ var h='<article class="panel"><img src="'+COMIC_IMG['seq'+p.num]+'" alt="Vignetta '+p.num+': '+esc(p.title)+'">';
+ h+='<div class="panel-head"><div><div class="seq">Sequenza '+p.num+' di 8</div><h3>'+esc(p.title)+'</h3></div><span class="time">'+esc(p.time)+'</span></div><div class="panel-body">';
+ p.items.forEach(function(it){
+  if(it.type==='narr'){ h+='<p class="narr">'+esc(it.text)+'</p>'; }
+  else{ h+='<div class="bubble '+whoSide(it.who)+' '+whoClass(it.who)+'"><b>'+esc(it.who)+'</b>'+esc(it.text)+'</div>'; }
+ });
+ return h+'</div></article>';
+}
+function renderIndex(){
+ var box=document.getElementById('seqIndex'); box.innerHTML='';
+ COMIC_PANELS.forEach(function(p,i){
+  var b=document.createElement('button');
+  b.type='button'; b.className='seq-chip'+(i===current?' active':'')+(i<current?' done':'');
+  b.textContent=p.num+' · '+p.title;
+  b.addEventListener('click',function(){ showPanel(i); document.getElementById('fumetto').scrollIntoView({behavior:'smooth'}); });
+  box.appendChild(b);
+ });
+}
+function showPanel(i){
+ if(i<0||i>=COMIC_PANELS.length) return;
+ current=i;
+ try{ localStorage.setItem('checkmatePanel', String(i)); }catch(e){}
+ document.getElementById('comicSingle').innerHTML=panelHTML(COMIC_PANELS[i]);
+ document.getElementById('comicProgress').textContent='Vignetta '+(i+1)+' di '+COMIC_PANELS.length+' — '+COMIC_PANELS[i].title;
+ document.getElementById('prevPanel').disabled=(i===0);
+ document.getElementById('nextPanel').disabled=(i===COMIC_PANELS.length-1);
+ renderIndex();
+}
+document.getElementById('prevPanel').addEventListener('click',function(){showPanel(current-1)});
+document.getElementById('nextPanel').addEventListener('click',function(){showPanel(current+1)});
+document.getElementById('modeSingle').addEventListener('click',function(){
+ document.getElementById('comicSingle').hidden=false; document.getElementById('comicNav').hidden=false;
+ document.getElementById('comicGrid').hidden=true;
+ document.getElementById('modeSingle').classList.add('active'); document.getElementById('modeGrid').classList.remove('active');
+});
+document.getElementById('modeGrid').addEventListener('click',function(){
+ var g=document.getElementById('comicGrid');
+ g.innerHTML=COMIC_PANELS.map(panelHTML).join('');
+ document.getElementById('comicSingle').hidden=true; document.getElementById('comicNav').hidden=true;
+ g.hidden=false;
+ document.getElementById('modeGrid').classList.add('active'); document.getElementById('modeSingle').classList.remove('active');
+});
+document.getElementById('comicIntro').innerHTML=COMIC_INTRO.map(function(t){return '<p>'+esc(t)+'</p>'}).join('');
+showPanel(current);
 </script>
 </body></html>
